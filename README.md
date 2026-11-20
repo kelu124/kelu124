@@ -36,14 +36,14 @@
 
 ### 🔊 Ultrasound hardware
 
-> Latest stable release: **[pic0rick](https://github.com/kelu124/pic0rick/)** ⭐ 119, an rp2040-based pulse-echo acquisition board.
+> Latest stable release: **[pic0rick](https://github.com/kelu124/pic0rick/)** ⭐ 121, an rp2040-based pulse-echo acquisition board.
 
 **In the works**
 
 - **[ultr4rick](https://github.com/kelu124/ultr4rick)** - The higher-power successor to pic0rick: RP2350B, 60 MS/s ADC, bipolar HV pulser, 8-channel HV mux, on-board envelope detection
 - **[rp569](https://github.com/kelu124/rp569)** - An RP2350B paired with a WCH CH569W to stream high-speed acquisitions to the host over USB 3.0 (v1.0 routed, JLCPCB files ready, firmware untested on hardware)
 - **[rp417](https://github.com/kelu124/rp417)** - A 6-layer test bench for the WCH CH32H417 (USB3, DVP capture from a 65 MS/s ADC, SDIO), supervised by an RP2350 that powers, flashes and pokes it for automated tests (rev A schematic + draft layout)
-- **[minus](https://github.com/kelu124/minus)** - A minimal, single-channel, low-cost pulse-echo platform, designed as a conference-workshop badge (early design)
+- **[minus](https://github.com/kelu124/minus)** - A minimal, single-channel, low-cost pulse-echo platform, designed as a conference-workshop badge: RP2354A + PIC32AK (on-chip ADC at ~25 Msps), working v1.1 prototype with datasheet and Python lib, OSHWA certified FR000032 ;)
 - **[wulrick](https://github.com/kelu124/wulrick)** - Side-by-side technical comparison of pic0rick and ETH Zurich's WULPUS wearable probe
 
 **Software & libraries**
@@ -59,7 +59,7 @@
 | Board | What it was |
 |---|---|
 | **[murgen-dev-kit](https://github.com/kelu124/murgen-dev-kit)** ⭐ 311 | The initial BeagleBone board |
-| **[echomods](https://github.com/kelu124/echomods/)** ⭐ 464 | Ultrasound processing modules |
+| **[echomods](https://github.com/kelu124/echomods/)** ⭐ 467 | Ultrasound processing modules |
 | **[un0rick](https://github.com/kelu124/un0rick)** ⭐ 177 | The first FPGA board, ice40 + Raspberry Pi: large and efficient |
 | **[lit3rick](https://github.com/kelu124/lit3rick/)** ⭐ 49 | Its smaller successor, and the [lit3-32](https://github.com/kelu124/lit3rick/tree/lit3-32) variant with more gain |
 | **[0xa5eded](https://github.com/kelu124/0xa5eded)** | A fast rp2040 acquisition board |
@@ -86,6 +86,7 @@ Designs certified by the [Open Source Hardware Association](https://certificatio
 <!-- OSHWA:START -->
 | Project | OSHWA UID | Certified | Hardware licence |
 |---|---|---|---|
+| **[minUS - low cost pic32/rp2354 pulse-echo](https://github.com/kelu124/minus)** | [FR000032](https://certification.oshwa.org/fr000032.html) | 2026-11-20 | TAPR |
 | **[pic0rick](https://github.com/kelu124/pic0rick/)** | [FR000023](https://certification.oshwa.org/fr000023.html) | 2024-10-21 | TAPR |
 | **[daq0rick](https://github.com/kelu124/0xa5eded)** | [FR000022](https://certification.oshwa.org/fr000022.html) | 2024-10-11 | TAPR |
 | **[MAX14866 devkit](https://github.com/kelu124/max14866)** | [FR000014](https://certification.oshwa.org/fr000014.html) | 2021-04-02 | CERN |

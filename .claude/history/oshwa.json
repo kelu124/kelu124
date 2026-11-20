@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-14",
+  "updated": "2026-11-20",
   "source": "public directory",
   "projects": {
     "FR000005": {
@@ -50,6 +50,13 @@
       "date": "2024-10-21",
       "hardware": "TAPR",
       "repo": "https://github.com/kelu124/pic0rick/"
+    },
+    "FR000032": {
+      "uid": "FR000032",
+      "name": "minUS - low cost pic32/rp2354 pulse-echo",
+      "date": "2026-11-20",
+      "hardware": "TAPR",
+      "repo": "https://github.com/kelu124/minus"
     }
   }
 }
