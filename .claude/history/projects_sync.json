@@ -1,9 +1,10 @@
 {
-  "last_sync": "2026-11-14",
-  "originals": 97,
+  "last_sync": "2026-12-15",
+  "originals": 99,
   "forks": 150,
   "new": [
-    "rp417"
+    "device_datasheet_template",
+    "piezOpen"
   ],
   "gone": []
 }

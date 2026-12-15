@@ -1,0 +1,24 @@
+# device_datasheet_template — managed by .claude/scripts/projects_sync.py
+# Fields down to `fetched` are refreshed from GitHub; the rest is hand-curated and kept.
+name = "device_datasheet_template"
+url = "https://github.com/kelu124/device_datasheet_template"
+description = "device_datasheet_template"
+homepage = ""
+license = ""
+language = "TeX"
+topics = []
+stars = 0
+forks = 0
+watchers = 0
+open_issues = 0
+created = "2026-12-13"
+pushed = "2026-12-14"
+archived = false
+default_branch = "main"
+fetched = "2026-12-15"
+
+category = "ultrasound-hardware"
+summary = "A common test methodology and LaTeX datasheet skeleton for single-element / muxed pulse-echo boards, so that pic0rick, minus, ultr4rick and friends all get measured and documented the same way. Core tests cover transmit, receive, noise, ADC, repeatability and the whole system, acquisitions are stored as .npz files, and the PDF rebuilds from the stored data without touching the hardware. Early days (v0.2.x)."
+keywords = ["datasheet", "test methodology", "pulse-echo", "characterisation", "reproducible measurements", "latex template", "npz data format"]
+tags = []
+curated = true

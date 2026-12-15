@@ -9,13 +9,13 @@ language = "Shell"
 topics = []
 stars = 0
 forks = 1
-watchers = 0
+watchers = 1
 open_issues = 0
 created = "2019-08-11"
 pushed = "2019-08-11"
 archived = false
 default_branch = "master"
-fetched = "2026-11-14"
+fetched = "2026-12-15"
 
 category = "hardware"
 summary = "A pHAT breakout for the NSA1166 pressure sensor conditioner, with both its SPI and I2C buses accessible from the Pi."

@@ -9,13 +9,13 @@ language = "JavaScript"
 topics = []
 stars = 0
 forks = 0
-watchers = 0
+watchers = 1
 open_issues = 0
 created = "2024-10-07"
 pushed = "2024-10-07"
 archived = false
 default_branch = "main"
-fetched = "2026-11-14"
+fetched = "2026-12-15"
 
 category = "web"
 summary = "A glTF viewer web component (Polymer) reused to display 3D models of the PROBONO living labs. Mostly upstream code, MIT."

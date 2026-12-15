@@ -36,7 +36,7 @@
 
 ### 🔊 Ultrasound hardware
 
-> Latest stable release: **[pic0rick](https://github.com/kelu124/pic0rick/)** ⭐ 121, an rp2040-based pulse-echo acquisition board.
+> Latest stable release: **[pic0rick](https://github.com/kelu124/pic0rick/)** ⭐ 125, an rp2040-based pulse-echo acquisition board.
 
 **In the works**
 
@@ -45,23 +45,25 @@
 - **[rp417](https://github.com/kelu124/rp417)** - A 6-layer test bench for the WCH CH32H417 (USB3, DVP capture from a 65 MS/s ADC, SDIO), supervised by an RP2350 that powers, flashes and pokes it for automated tests (rev A schematic + draft layout)
 - **[minus](https://github.com/kelu124/minus)** - A minimal, single-channel, low-cost pulse-echo platform, designed as a conference-workshop badge: RP2354A + PIC32AK (on-chip ADC at ~25 Msps), working v1.1 prototype with datasheet and Python lib, OSHWA certified FR000032 ;)
 - **[wulrick](https://github.com/kelu124/wulrick)** - Side-by-side technical comparison of pic0rick and ETH Zurich's WULPUS wearable probe
+- **[piezOpen](https://github.com/kelu124/piezOpen)** - How to build your own immersion piezo transducers (1-10 MHz, single elements and arrays): 60+ papers boiled down to one-pagers, a materials tracker and build guides. First build still to come ;)
 
 **Software & libraries**
 
 - **[pyusbus](https://github.com/kelu124/pyusbus)** ⭐ 31 - Python APIs for USB ultrasound probes
 - **[us_rf_processing](https://github.com/kelu124/us_rf_processing)** ⭐ 31 - B-mode ultrasound image reconstruction from RF data
-- **[openultrasoundprojects](https://github.com/kelu124/openultrasoundprojects)** ⭐ 28 - Curated collection of open-source ultrasound projects
+- **[openultrasoundprojects](https://github.com/kelu124/openultrasoundprojects)** ⭐ 27 - Curated collection of open-source ultrasound projects
 - **[pyUProbe1](https://github.com/kelu124/pyUProbe1)** - Python library for uProbe-1 ultrasound probe acquisitions
+- **[device_datasheet_template](https://github.com/kelu124/device_datasheet_template)** - Common test methodology and LaTeX datasheet skeleton for pulse-echo boards, so they all get measured the same way
 
 <details>
 <summary><b>🕰️ Past devices</b> (not maintained anymore)</summary>
 
 | Board | What it was |
 |---|---|
-| **[murgen-dev-kit](https://github.com/kelu124/murgen-dev-kit)** ⭐ 311 | The initial BeagleBone board |
-| **[echomods](https://github.com/kelu124/echomods/)** ⭐ 467 | Ultrasound processing modules |
+| **[murgen-dev-kit](https://github.com/kelu124/murgen-dev-kit)** ⭐ 310 | The initial BeagleBone board |
+| **[echomods](https://github.com/kelu124/echomods/)** ⭐ 470 | Ultrasound processing modules |
 | **[un0rick](https://github.com/kelu124/un0rick)** ⭐ 177 | The first FPGA board, ice40 + Raspberry Pi: large and efficient |
-| **[lit3rick](https://github.com/kelu124/lit3rick/)** ⭐ 49 | Its smaller successor, and the [lit3-32](https://github.com/kelu124/lit3rick/tree/lit3-32) variant with more gain |
+| **[lit3rick](https://github.com/kelu124/lit3rick/)** ⭐ 48 | Its smaller successor, and the [lit3-32](https://github.com/kelu124/lit3rick/tree/lit3-32) variant with more gain |
 | **[0xa5eded](https://github.com/kelu124/0xa5eded)** | A fast rp2040 acquisition board |
 | **[bomanz](https://github.com/kelu124/bomanz)** ⭐ 22 | High-speed Raspberry Pi HAT for data acquisition |
 | **[PMOD_rp2040](https://github.com/kelu124/PMOD_rp2040)** | Signal acquisition and transmission modules, PMOD standard |
@@ -100,7 +102,7 @@ Designs certified by the [Open Source Hardware Association](https://certificatio
 
 ### 🧪 Experimental, FPGA & AI
 
-- **[awesome-latticeFPGAs](https://github.com/kelu124/awesome-latticeFPGAs)** ⭐ 366 - Curated list of Lattice FPGA boards using open tools
+- **[awesome-latticeFPGAs](https://github.com/kelu124/awesome-latticeFPGAs)** ⭐ 369 - Curated list of Lattice FPGA boards using open tools
 - **[lattice-verilog-projects](https://github.com/kelu124/lattice-verilog-projects)** - Knowledge base of 200+ reusable open gateware cores for ULX3S and other Lattice boards ([website](https://kelu124.github.io/lattice-verilog-projects/))
 - **[frugalai-challenge_pico](https://github.com/kelu124/frugalai-challenge_pico)** - TinyML inference on the RP2040 microcontroller
 - **[Futures](https://github.com/kelu124/Futures)** - Substack newsletter link management and analysis
