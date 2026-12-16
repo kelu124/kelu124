@@ -10,6 +10,17 @@
 [![Website](https://img.shields.io/badge/-KGhosh.me-555?style=flat-square&logo=About.me&logoColor=white)](https://kghosh.me/)
 [![Matrix chat](https://img.shields.io/badge/-%23un0rick--general-000000?style=flat-square&logo=matrix&logoColor=white)](https://app.element.io/#/room/#un0rick-general:matrix.org)
 
+[![Website: un0rick.cc](https://img.shields.io/badge/website-un0rick.cc-green?style=flat-square)](https://un0rick.cc)
+[![Documentation: pic0rick](https://img.shields.io/badge/documentation-pic0rick-green?style=flat-square)](https://un0rick.cc/pic0rick)
+[![Email: kelu@un0rick.cc](https://img.shields.io/badge/email-kelu%40un0rick.cc-informational?style=flat-square)](mailto:kelu@un0rick.cc)
+[![OSII Matrix](https://img.shields.io/badge/OSII-Matrix-black?style=flat-square&logo=matrix)](https://matrix.to/#/#osii-ultrasound:matrix.org)
+[![Buy on Tindie](https://img.shields.io/badge/Tindie-store-17aeb9?style=flat-square)](https://www.tindie.com/stores/kelu124/)
+
+[![pic0rick OSHWA FR000023](https://img.shields.io/badge/pic0rick%20OSHW-FR000023-blue?style=flat-square)](https://certification.oshwa.org/fr000023.html)
+[![pic0rick firmware build](https://img.shields.io/github/actions/workflow/status/kelu124/pic0rick/firmware.yml?branch=main&style=flat-square&label=pic0rick%20build)](https://github.com/kelu124/pic0rick/actions/workflows/firmware.yml)
+[![pic0rick latest firmware](https://img.shields.io/github/v/release/kelu124/pic0rick?style=flat-square&label=pic0rick%20firmware)](https://github.com/kelu124/pic0rick/releases/latest)
+[![pic0rick last commit](https://img.shields.io/github/last-commit/kelu124/pic0rick?style=flat-square&label=pic0rick%20last%20commit)](https://github.com/kelu124/pic0rick/commits/main)
+
 </div>
 
 ---

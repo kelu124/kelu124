@@ -54,7 +54,9 @@ https://github.com/kelu124. Claude's job here is to keep it reasonably up to dat
   (flagship callout, in the works, software, collapsible Past devices table, Backlog) →
   OSHWA-certified (generated table) → Experimental, FPGA & AI → Fun → Papers & publications
   (generated) → Stats.
-- Header badges: LinkedIn, Hackaday, Substack, website, Matrix chat (#un0rick-general). No donation badges.
+- Header badges: LinkedIn, Hackaday, Substack, website, Matrix chat (#un0rick-general); then two rows mirroring
+  the pic0rick README: site/docs/email/OSII chat/Tindie, and pic0rick status (OSHWA, build, firmware, last commit).
+  No donation badges.
 - Voice: first person, casual, light emoji, a wink here and there ";)". Don't
   polish it into corporate prose; keep the owner's phrasing when editing.
 - Ultrasound hardware is the core identity — pic0rick is the current flagship;
