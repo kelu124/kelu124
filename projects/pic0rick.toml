@@ -10,12 +10,12 @@ topics = ["ndt", "non-destructive-testing", "pico", "rp2040", "ultrasound", "ult
 stars = 125
 forks = 30
 watchers = 8
-open_issues = 5
+open_issues = 4
 created = "2024-03-31"
 pushed = "2026-12-02"
 archived = false
 default_branch = "main"
-fetched = "2026-12-15"
+fetched = "2026-12-16"
 
 category = "ultrasound-hardware"
 summary = "The current flagship: an RP2040 (or RP2350) based acquisition board for pulse-echo ultrasound, with a 60 Msps 10-bit ADC, protected front end and AD8331 + MCP4812 time-gain compensation. A single PMOD takes the pulser + HV board (three-level pulses via MD1210 + TC6320), a double PMOD takes a VGA output, a MAX14866 mux or whatever you fancy. Both PIOs do the heavy lifting. KiCad files, unified RP2040/RP2350 firmware and notebooks are published, and boards are on Tindie."

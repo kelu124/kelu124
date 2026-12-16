@@ -1,10 +1,9 @@
 {
-  "last_sync": "2026-12-15",
-  "originals": 99,
+  "last_sync": "2026-12-16",
+  "originals": 100,
   "forks": 150,
   "new": [
-    "device_datasheet_template",
-    "piezOpen"
+    "rpDoppler"
   ],
   "gone": []
 }

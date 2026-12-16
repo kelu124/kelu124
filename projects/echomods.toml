@@ -9,13 +9,13 @@ language = "Jupyter Notebook"
 topics = ["altium", "beaglebone-black", "daq", "fpga", "hardware", "ice40", "kicad", "open-source", "raspberrypi", "ultrasound"]
 stars = 470
 forks = 122
-watchers = 45
+watchers = 44
 open_issues = 0
 created = "2016-04-12"
 pushed = "2026-10-08"
 archived = false
 default_branch = "master"
-fetched = "2026-12-15"
+fetched = "2026-12-16"
 
 category = "ultrasound-hardware"
 summary = "The historical mothership: a low-cost, open-source kit of modules (pulser, analog front end, ADC, motherboard) to let scientists, hackers and makers hack their way to ultrasound imaging for under 500$ at home. Years of raw experiment logs, probes, notebooks and the article in the Journal of Open Hardware all live here. Not a medical scanner, but a great pedagogical and NDT playground, and the ancestor of un0rick and pic0rick."

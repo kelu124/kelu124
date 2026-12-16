@@ -1,0 +1,24 @@
+# rpDoppler — managed by .claude/scripts/projects_sync.py
+# Fields down to `fetched` are refreshed from GitHub; the rest is hand-curated and kept.
+name = "rpDoppler"
+url = "https://github.com/kelu124/rpDoppler"
+description = "Litterature review for ultrasound doppler"
+homepage = ""
+license = ""
+language = "Python"
+topics = []
+stars = 0
+forks = 0
+watchers = 0
+open_issues = 0
+created = "2026-12-16"
+pushed = "2026-12-16"
+archived = false
+default_branch = "main"
+fetched = "2026-12-16"
+
+category = "ultrasound-research"
+summary = "Documents the requirements for ultrasound Doppler, pulsed (PW) and continuous wave (CW), towards an open-hardware design to complement pic0rick. 17 sources analysed so far: paper one-pagers, lessons learned (formulas, design rationale), transducers and drive, and what pic0rick would still need (multi-cycle bursts, phase-coherent shots, a way to handle many echoes). Literature and calculations only: no hardware yet, and target medium, depth and speed are still open."
+keywords = ["doppler", "pulsed wave", "continuous wave", "flow measurement", "literature review", "design requirements", "transducer"]
+tags = ["rp2350"]
+curated = true

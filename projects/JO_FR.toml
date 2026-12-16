@@ -15,7 +15,7 @@ created = "2020-04-14"
 pushed = "2020-04-14"
 archived = false
 default_branch = "master"
-fetched = "2026-12-15"
+fetched = "2026-12-16"
 
 category = "data"
 summary = "Exploration de donnees on the Olympic Games (JO), built on other open datasets. Notebooks, French."

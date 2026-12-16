@@ -15,7 +15,7 @@ created = "2026-12-13"
 pushed = "2026-12-14"
 archived = false
 default_branch = "main"
-fetched = "2026-12-15"
+fetched = "2026-12-16"
 
 category = "ultrasound-hardware"
 summary = "A common test methodology and LaTeX datasheet skeleton for single-element / muxed pulse-echo boards, so that pic0rick, minus, ultr4rick and friends all get measured and documented the same way. Core tests cover transmit, receive, noise, ADC, repeatability and the whole system, acquisitions are stored as .npz files, and the PDF rebuilds from the stored data without touching the hardware. Early days (v0.2.x)."

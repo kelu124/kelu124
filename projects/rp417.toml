@@ -9,13 +9,13 @@ language = "C"
 topics = []
 stars = 2
 forks = 0
-watchers = 0
+watchers = 1
 open_issues = 0
 created = "2026-11-12"
 pushed = "2026-12-04"
 archived = false
 default_branch = "main"
-fetched = "2026-12-15"
+fetched = "2026-12-16"
 
 category = "hardware"
 summary = "A 6-layer KiCad dev board to push the WCH CH32H417 to its limits (USB3 SuperSpeed throughput, DVP parallel capture from an ADC10065 at 65 MSPS, on-chip ADC/HSADC, SD over SDIO) with automated tests: an on-board RP2350 supervises the CH32 (power, reset, flashing via minichlink/funprog, stimulus from an Si5351) and both chips talk to the host over USB. The CH32 also works standalone. Rev A schematic and draft layout, generated from Python scripts; not yet ordered."

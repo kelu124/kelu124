@@ -1,5 +1,5 @@
 # Forks of other people's repositories — fully managed by .claude/scripts/projects_sync.py
-fetched = "2026-12-15"
+fetched = "2026-12-16"
 
 [[fork]]
 name = "13_potentiel_solaire"

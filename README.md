@@ -45,7 +45,8 @@
 - **[rp417](https://github.com/kelu124/rp417)** - A 6-layer test bench for the WCH CH32H417 (USB3, DVP capture from a 65 MS/s ADC, SDIO), supervised by an RP2350 that powers, flashes and pokes it for automated tests (rev A schematic + draft layout)
 - **[minus](https://github.com/kelu124/minus)** - A minimal, single-channel, low-cost pulse-echo platform, designed as a conference-workshop badge: RP2354A + PIC32AK (on-chip ADC at ~25 Msps), working v1.1 prototype with datasheet and Python lib, OSHWA certified FR000032 ;)
 - **[wulrick](https://github.com/kelu124/wulrick)** - Side-by-side technical comparison of pic0rick and ETH Zurich's WULPUS wearable probe
-- **[piezOpen](https://github.com/kelu124/piezOpen)** - How to build your own immersion piezo transducers (1-10 MHz, single elements and arrays): 60+ papers boiled down to one-pagers, a materials tracker and build guides. First build still to come ;)
+- **[piezOpen](https://github.com/kelu124/piezOpen)** - Literature review for building ultrasound transducers, to make your own immersion piezos (1-10 MHz, single elements and arrays): 60+ papers boiled down to one-pagers, a materials tracker and build guides. First build still to come ;)
+- **[rpDoppler](https://github.com/kelu124/rpDoppler)** - Documenting the requirements for ultrasound Doppler, pulsed (PW) and continuous wave (CW), as a future complement to pic0rick: 17 sources analysed so far, no hardware yet
 
 **Software & libraries**
 
